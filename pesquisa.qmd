@@ -31,7 +31,7 @@ Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvol
 ::: {.pub}
 [Estimating measles reintroduction risk in São Paulo using machine learning](https://doi.org/10.1016/j.puhe.2026.106417)
 
-**Denise Cammarota**, D. P. Mori, F. C. da Silva Sales, I. Galvão, A. T. da Silva Gomes, et al.
+**Denise Cammarota**, Danilo Pereira Mori, Flávia Cristina da Silva Sales, Isabela Galvão, Alícia Tavares da Silva Gomes, Frederico Prado, Ramon Wilk da Silva, Raquel Gardini Sanches Palasio, Pamella Cristina de Carvalho Lucas, Telma Regina Marques Pinto Carvalhanas, Ana Lúcia Frugis Yu
 
 *Public Health*, 258, 106417, 2026
 :::
