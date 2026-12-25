@@ -17,8 +17,8 @@
     "objectID": "projetos.html#endemic-channels",
     "href": "projetos.html#endemic-channels",
     "title": "Projetos",
-    "section": "endemic.channels",
-    "text": "endemic.channels\n\nPacote em R para calcular e visualizar canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.\nA figura usa o conjunto de dados de exemplo do pacote.\nR, ggplot2, dplyr\nCódigo e instalação"
+    "section": "Canais endêmicos em R",
+    "text": "Canais endêmicos em R\n\nO pacote endemic.channels calcula e visualiza canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.\nA figura usa o conjunto de dados de exemplo do pacote.\nR, ggplot2, dplyr\nCódigo e instalação"
   },
   {
     "objectID": "projetos.html#tutorial-de-pinns",
@@ -67,7 +67,7 @@
     "href": "pesquisa.html#temas",
     "title": "Pesquisa",
     "section": "Temas",
-    "text": "Temas\n\n\n\n\nDados públicos de vigilância\nTécnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.\nPacote endemic.channels\n\n\n\n\n\nRisco de sarampo\nEstimativa do risco de sarampo nos municípios do estado de São Paulo a partir de dados públicos e machine learning.\nArtigo · Projeto\n\n\n\n\n\nSuscetibilidade ao sarampo\nUso de modelos para estimar a suscetibilidade da população ao sarampo.\nArtigo\n\n\n\n\n\n\n\nTemperaturaMosquitosCasos\n\n\nClima, vetores e dengue\nComo a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nPreprint\n\n\n\n\n\nNovos métodos\nAplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas.\nTutorial"
+    "text": "Temas\n\n\n\n\nDados públicos de vigilância\nTécnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.\nPacote endemic.channels\n\n\n\n\n\nEstimativa de risco\nEstimativa do risco de sarampo nos municípios do estado de São Paulo a partir de dados públicos e machine learning.\nArtigo · Projeto\n\n\n\n\n\nSuscetibilidade ao sarampo\nUso de modelos para estimar a suscetibilidade da população ao sarampo.\nArtigo\n\n\n\n\n\n\n\nTemperaturaMosquitosCasos\n\n\nClima, vetores e dengue\nComo a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nPreprint\n\n\n\n\n\nNovos métodos\nAnálise causal de séries temporais com Empirical Dynamic Modeling (EDM) e redes neurais informadas pela física (PINNs), aplicadas a doenças infecciosas.\nPreprint (EDM) · Tutorial (PINNs)"
   },
   {
     "objectID": "pesquisa.html#artigos",

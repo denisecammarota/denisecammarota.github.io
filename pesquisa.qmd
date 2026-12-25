@@ -23,7 +23,7 @@ Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidem
 ::: {.tema}
 ![](media/pesquisa/risco-sarampo.jpg){.tema-fig fig-alt="Mapa do estado de São Paulo com o risco de sarampo estimado por município"}
 
-### Risco de sarampo
+### Estimativa de risco
 
 Estimativa do risco de sarampo nos municípios do estado de São Paulo a partir de dados públicos e machine learning.
 
@@ -62,9 +62,9 @@ Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.
 
 ### Novos métodos
 
-Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas.
+Análise causal de séries temporais com Empirical Dynamic Modeling (EDM) e redes neurais informadas pela física (PINNs), aplicadas a doenças infecciosas.
 
-[Tutorial](projetos.qmd#tutorial-de-pinns)
+[Preprint (EDM)](#preprint-dengue) · [Tutorial (PINNs)](projetos.qmd#tutorial-de-pinns)
 :::
 
 ::::
