@@ -1,0 +1,55 @@
+---
+title: "Pesquisa"
+page-layout: article
+toc: false
+---
+
+Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvolvo métodos quantitativos para a saúde pública e a vigilância epidemiológica. Minha tese de doutorado, no IFT-UNESP, trata da modelagem matemática de doenças tropicais com heterogeneidades.
+
+## Temas
+
+**Clima, vetores e dengue.** Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.
+
+**Suscetibilidade ao sarampo.** Como estimar a suscetibilidade por idade a partir de dados de vigilância de rotina.
+
+**Heterogeneidade espacial.** Como a aglomeração altera o limiar epidêmico em relação a modelos de população bem misturada.
+
+**Dinâmica de populações.** Coexistência de espécies em modelos de competição com efeito Allee.
+
+## Artigos
+
+::: {.pub}
+[Estimating age-stratified measles susceptibility using the screening method: an example from 2018–21 measles resurgence in Brazil](https://doi.org/10.1093/trstmh/trag116)
+
+**Denise Cammarota**, Renato Mendes Coutinho, Roberto André Kraenkel
+
+*Transactions of the Royal Society of Tropical Medicine and Hygiene*, 2026
+:::
+
+::: {.pub}
+[Lotka–Volterra model with Allee effect: equilibria, coexistence and size scaling of maximum and minimum abundance](https://doi.org/10.1007/s00285-023-02012-5)
+
+**Denise Cammarota**, Noemi Zeraick Monteiro, Rafael Menezes, Hugo Fort, Angel M. Segura
+
+*Journal of Mathematical Biology*, 87, 82, 2023
+:::
+
+## Preprints
+
+::: {.pub}
+[Mean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak](https://arxiv.org/abs/2612.25452)
+
+Gabriel V. Vian, **Denise Cammarota**, Roberto A. Kraenkel
+
+arXiv:2612.25452, 2026
+:::
+
+::: {.pub}
+[Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1)
+
+Em coautoria com Renato Mendes Coutinho, Roberto A. Kraenkel, Karina dos Santos e Lincoln Suesdek
+
+Research Square, 2026
+:::
+
+A lista completa está no [Google Scholar](https://scholar.google.com/citations?user=2E4me28AAAAJ&hl=es).

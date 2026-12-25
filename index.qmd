@@ -1,28 +1,59 @@
 ---
-title: ""
-image: media/header.jpeg
+pagetitle: "Denise Cammarota"
+page-layout: custom
 toc: false
-about:
-  template: trestles
-  image-shape: round
-  image-width: 24em
-  links:
-    - text: LinkedIn
-      href: https://www.linkedin.com/in/denise-cammarota/
-    - text: GitHub
-      href: https://github.com/denisecammarota
-    - text: Email
-      href: mailto:denisescammarota@gmail.com
-    - text: Bluesky
-      href: https://bsky.app/profile/denisecamm.bsky.social
-    - text: Google Scholar
-      href: https://scholar.google.com/citations?user=2E4me28AAAAJ&hl=es
 ---
 
-## Denise Cammarota
+```{=html}
+<header class="hero">
+<div class="wrap hero-inner">
+<div class="hero-text">
+<h1>Denise Cammarota</h1>
+<p class="hero-lead">Pesquisadora de doutorado em Física no Instituto de Física Teórica (IFT&#8209;UNESP), em São Paulo. Trabalho na interseção entre modelagem matemática, ciência de dados e epidemiologia, com foco na dinâmica de doenças infecciosas.</p>
+<ul class="hero-links">
+<li><a href="mailto:denisescammarota@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a></li>
+<li><a href="https://scholar.google.com/citations?user=2E4me28AAAAJ&hl=es"><i class="bi bi-mortarboard" aria-hidden="true"></i>Google Scholar</a></li>
+<li><a href="https://github.com/denisecammarota"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/denise-cammarota/"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+<li><a href="https://bsky.app/profile/denisecamm.bsky.social"><i class="bi bi-cloud" aria-hidden="true"></i>Bluesky</a></li>
+</ul>
+</div>
+<img class="hero-photo" src="media/header.jpeg" width="400" height="400" alt="Denise Cammarota dando aula, com um microfone na mão e apontando para equações em uma lousa verde">
+</div>
+<!-- Curvas de infectados de um modelo SIR com R0 = 3; 2,2 e 1,7 -->
+<svg class="hero-curves" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+<path class="c1" d="M0 150 L0 145.6 L8 145.4 L15 145.2 L22 145.0 L30 144.7 L38 144.3 L45 143.7 L52 142.9 L60 142.0 L68 140.7 L75 139.0 L82 136.9 L90 134.1 L98 130.5 L105 126.0 L112 120.3 L120 113.4 L128 105.1 L135 95.4 L142 84.4 L150 72.6 L158 60.3 L165 48.4 L172 37.5 L180 28.4 L188 21.6 L195 17.5 L202 16.0 L210 16.9 L218 19.9 L225 24.6 L232 30.5 L240 37.3 L248 44.5 L255 52.0 L262 59.4 L270 66.6 L278 73.6 L285 80.2 L292 86.4 L300 92.1 L308 97.4 L315 102.3 L322 106.7 L330 110.8 L338 114.4 L345 117.7 L352 120.7 L360 123.4 L368 125.8 L375 128.0 L382 129.9 L390 131.7 L398 133.2 L405 134.6 L412 135.9 L420 137.0 L428 138.0 L435 138.9 L442 139.7 L450 140.4 L458 141.0 L465 141.5 L472 142.0 L480 142.5 L488 142.9 L495 143.2 L502 143.5 L510 143.8 L518 144.0 L525 144.3 L532 144.5 L540 144.6 L548 144.8 L555 144.9 L562 145.0 L570 145.1 L578 145.2 L585 145.3 L592 145.4 L600 145.5 L608 145.5 L615 145.6 L622 145.6 L630 145.7 L638 145.7 L645 145.7 L652 145.8 L660 145.8 L668 145.8 L675 145.8 L682 145.9 L690 145.9 L698 145.9 L705 145.9 L712 145.9 L720 145.9 L728 145.9 L735 145.9 L742 145.9 L750 146.0 L758 146.0 L765 146.0 L772 146.0 L780 146.0 L788 146.0 L795 146.0 L802 146.0 L810 146.0 L818 146.0 L825 146.0 L832 146.0 L840 146.0 L848 146.0 L855 146.0 L862 146.0 L870 146.0 L878 146.0 L885 146.0 L892 146.0 L900 146.0 L908 146.0 L915 146.0 L922 146.0 L930 146.0 L938 146.0 L945 146.0 L952 146.0 L960 146.0 L968 146.0 L975 146.0 L982 146.0 L990 146.0 L998 146.0 L1005 146.0 L1012 146.0 L1020 146.0 L1028 146.0 L1035 146.0 L1042 146.0 L1050 146.0 L1058 146.0 L1065 146.0 L1072 146.0 L1080 146.0 L1088 146.0 L1095 146.0 L1102 146.0 L1110 146.0 L1118 146.0 L1125 146.0 L1132 146.0 L1140 146.0 L1148 146.0 L1155 146.0 L1162 146.0 L1170 146.0 L1178 146.0 L1185 146.0 L1192 146.0 L1200 146.0 L1200 150 Z"/>
+<path class="c2" d="M0 150 L0 145.6 L8 145.5 L15 145.4 L22 145.3 L30 145.2 L38 145.0 L45 144.8 L52 144.6 L60 144.3 L68 144.0 L75 143.7 L82 143.3 L90 142.8 L98 142.2 L105 141.5 L112 140.7 L120 139.7 L128 138.6 L135 137.4 L142 135.9 L150 134.2 L158 132.2 L165 130.0 L172 127.5 L180 124.6 L188 121.5 L195 117.9 L202 114.1 L210 110.0 L218 105.5 L225 100.9 L232 96.2 L240 91.4 L248 86.7 L255 82.2 L262 78.0 L270 74.3 L278 71.1 L285 68.5 L292 66.7 L300 65.5 L308 65.1 L315 65.3 L322 66.2 L330 67.7 L338 69.6 L345 72.0 L352 74.8 L360 77.8 L368 81.0 L375 84.3 L382 87.7 L390 91.1 L398 94.5 L405 97.8 L412 101.0 L420 104.1 L428 107.1 L435 110.0 L442 112.7 L450 115.2 L458 117.6 L465 119.8 L472 121.9 L480 123.9 L488 125.7 L495 127.3 L502 128.9 L510 130.3 L518 131.6 L525 132.9 L532 134.0 L540 135.0 L548 136.0 L555 136.8 L562 137.6 L570 138.4 L578 139.0 L585 139.6 L592 140.2 L600 140.7 L608 141.2 L615 141.6 L622 142.0 L630 142.4 L638 142.7 L645 143.0 L652 143.2 L660 143.5 L668 143.7 L675 143.9 L682 144.1 L690 144.3 L698 144.4 L705 144.6 L712 144.7 L720 144.8 L728 144.9 L735 145.0 L742 145.1 L750 145.2 L758 145.3 L765 145.3 L772 145.4 L780 145.4 L788 145.5 L795 145.5 L802 145.6 L810 145.6 L818 145.7 L825 145.7 L832 145.7 L840 145.7 L848 145.8 L855 145.8 L862 145.8 L870 145.8 L878 145.8 L885 145.9 L892 145.9 L900 145.9 L908 145.9 L915 145.9 L922 145.9 L930 145.9 L938 145.9 L945 145.9 L952 145.9 L960 145.9 L968 145.9 L975 146.0 L982 146.0 L990 146.0 L998 146.0 L1005 146.0 L1012 146.0 L1020 146.0 L1028 146.0 L1035 146.0 L1042 146.0 L1050 146.0 L1058 146.0 L1065 146.0 L1072 146.0 L1080 146.0 L1088 146.0 L1095 146.0 L1102 146.0 L1110 146.0 L1118 146.0 L1125 146.0 L1132 146.0 L1140 146.0 L1148 146.0 L1155 146.0 L1162 146.0 L1170 146.0 L1178 146.0 L1185 146.0 L1192 146.0 L1200 146.0 L1200 150 Z"/>
+<path class="c3" d="M0 150 L0 145.6 L8 145.5 L15 145.5 L22 145.4 L30 145.4 L38 145.3 L45 145.2 L52 145.1 L60 145.1 L68 145.0 L75 144.8 L82 144.7 L90 144.6 L98 144.4 L105 144.3 L112 144.1 L120 143.9 L128 143.7 L135 143.5 L142 143.2 L150 142.9 L158 142.6 L165 142.3 L172 141.9 L180 141.5 L188 141.1 L195 140.6 L202 140.1 L210 139.5 L218 138.9 L225 138.3 L232 137.6 L240 136.8 L248 136.0 L255 135.1 L262 134.1 L270 133.1 L278 132.0 L285 130.9 L292 129.6 L300 128.4 L308 127.0 L315 125.7 L322 124.2 L330 122.8 L338 121.2 L345 119.7 L352 118.2 L360 116.6 L368 115.1 L375 113.6 L382 112.1 L390 110.7 L398 109.4 L405 108.2 L412 107.0 L420 106.0 L428 105.1 L435 104.4 L442 103.7 L450 103.3 L458 103.0 L465 102.8 L472 102.8 L480 103.0 L488 103.2 L495 103.7 L502 104.2 L510 104.9 L518 105.7 L525 106.5 L532 107.5 L540 108.5 L548 109.6 L555 110.8 L562 111.9 L570 113.2 L578 114.4 L585 115.6 L592 116.9 L600 118.1 L608 119.3 L615 120.5 L622 121.7 L630 122.9 L638 124.0 L645 125.1 L652 126.2 L660 127.2 L668 128.2 L675 129.2 L682 130.1 L690 131.0 L698 131.8 L705 132.7 L712 133.4 L720 134.2 L728 134.8 L735 135.5 L742 136.1 L750 136.7 L758 137.3 L765 137.8 L772 138.3 L780 138.8 L788 139.2 L795 139.6 L802 140.0 L810 140.4 L818 140.8 L825 141.1 L832 141.4 L840 141.7 L848 142.0 L855 142.2 L862 142.5 L870 142.7 L878 142.9 L885 143.1 L892 143.3 L900 143.5 L908 143.6 L915 143.8 L922 143.9 L930 144.1 L938 144.2 L945 144.3 L952 144.4 L960 144.5 L968 144.6 L975 144.7 L982 144.8 L990 144.9 L998 144.9 L1005 145.0 L1012 145.1 L1020 145.1 L1028 145.2 L1035 145.2 L1042 145.3 L1050 145.3 L1058 145.4 L1065 145.4 L1072 145.5 L1080 145.5 L1088 145.5 L1095 145.6 L1102 145.6 L1110 145.6 L1118 145.6 L1125 145.7 L1132 145.7 L1140 145.7 L1148 145.7 L1155 145.7 L1162 145.8 L1170 145.8 L1178 145.8 L1185 145.8 L1192 145.8 L1200 145.8 L1200 150 Z"/>
+</svg>
+</header>
+```
 
-Sou pesquisadora de doutorado em Física no Instituto de Física Teórica (IFT-UNESP), em São Paulo, atuando na interseção entre modelagem matemática, ciência de dados e epidemiologia, com foco na dinâmica de doenças infecciosas.
+:::: {.wrap .home-body}
+
+::: {.home-row}
+## O que faço
 
 Minha atuação envolve análise e visualização de dados, construção de relatórios e painéis de monitoramento, produção científica, assim como modelagem matemática e desenvolvimento de métodos quantitativos.
 
-Neste site compartilho projetos, tutoriais e meu blog pessoal focado em assuntos de modelagem, visualização e ciência de dados gerais.
+[Formação e competências](about.qmd)
+:::
+
+::: {.home-row}
+## Publicações em destaque
+
+- [Estimating age-stratified measles susceptibility using the screening method](https://doi.org/10.1093/trstmh/trag116) [*Transactions of the Royal Society of Tropical Medicine and Hygiene*, 2026]{.pub-meta}
+- [Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1) [Preprint, Research Square, 2026]{.pub-meta}
+
+[Toda a pesquisa](pesquisa.qmd)
+:::
+
+::: {.home-row}
+## Blog
+
+Neste site também mantenho um blog pessoal sobre modelagem, visualização e ciência de dados em geral.
+
+[Ler o blog](blog/index.qmd)
+:::
+
+::::

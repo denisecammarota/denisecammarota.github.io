@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - fonts/*
+
+lang: pt-BR
 
 website:
   title: "Denise Cammarota"
@@ -10,8 +14,8 @@ website:
         href: index.qmd
       - text: Sobre mim
         href: about.qmd
-      #- text: Pesquisa
-      #  href: research.qmd
+      - text: Pesquisa
+        href: pesquisa.qmd
       - text: Blog
         href: blog/index.qmd
       #- text: Projetos
@@ -21,13 +25,15 @@ website:
     right:
       - icon: github
         href: https://github.com/denisecammarota
+        aria-label: GitHub
 
 format:
   html:
-    theme: minty
+    theme: [default, theme.scss]
     css: styles.css
     toc: true
     page-layout: full
+    # O padrão (mathjax) do Quarto 1.3 carrega polyfill.io, domínio comprometido em 2024
+    html-math-method: katex
 
 editor: visual
-
