@@ -8,19 +8,70 @@ Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvol
 
 ## Temas
 
-**Dados públicos de vigilância.** Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.
+:::: {.temas}
 
-**Risco de sarampo.** Estimativa do risco de sarampo a partir de dados públicos.
+::: {.tema}
+![](media/pesquisa/vigilancia.jpg){.tema-fig fig-alt="Canal endêmico com faixas de cor: abaixo do esperado, esperado, alerta e epidemia"}
 
-**Suscetibilidade ao sarampo.** Uso de modelos para estimar a suscetibilidade da população ao sarampo.
+### Dados públicos de vigilância
 
-**Clima, vetores e dengue.** Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.
+Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.
 
-**Novos métodos.** Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas. Tenho um [tutorial de PINNs no GitHub](https://github.com/denisecammarota/pinn-infectious-disease), em inglês.
+[Artigo sobre meningite](#artigo-meningite) · [Pacote endemic.channels](projetos.qmd#endemic-channels)
+:::
+
+::: {.tema}
+![](media/pesquisa/risco-sarampo.jpg){.tema-fig fig-alt="Mapa do estado de São Paulo com o risco de sarampo estimado por município"}
+
+### Risco de sarampo
+
+Estimativa do risco de sarampo nos municípios do estado de São Paulo a partir de dados públicos e machine learning.
+
+[Artigo](#artigo-risco) · [Projeto](projetos.qmd#risco-de-sarampo)
+:::
+
+::: {.tema}
+![](media/pesquisa/suscetibilidade.jpg){.tema-fig fig-alt="Histograma de casos de sarampo por idade, com picos em bebês e em adultos jovens"}
+
+### Suscetibilidade ao sarampo
+
+Uso de modelos para estimar a suscetibilidade da população ao sarampo.
+
+[Artigo](#artigo-suscetibilidade)
+:::
+
+::: {.tema}
+```{=html}
+<svg class="tema-fig" viewBox="0 0 300 200" role="img" aria-label="Esquema: a temperatura influencia os mosquitos e os casos de dengue; os mosquitos influenciam os casos">
+<defs><marker id="seta" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1f6a5c"/></marker></defs>
+<g fill="none" stroke="#1f6a5c" stroke-width="2" marker-end="url(#seta)"><path d="M122 66 L92 118"/><path d="M178 66 L208 118"/><path d="M127 141 L161 141"/></g>
+<g fill="#fff" stroke="#1f6a5c" stroke-width="2"><rect x="90" y="26" width="120" height="38" rx="5"/><rect x="21" y="122" width="104" height="38" rx="5"/><rect x="167" y="122" width="112" height="38" rx="5"/></g>
+<g fill="#26312e" font-size="16" text-anchor="middle"><text x="150" y="50">Temperatura</text><text x="73" y="146">Mosquitos</text><text x="223" y="146">Casos</text></g>
+</svg>
+```
+
+### Clima, vetores e dengue
+
+Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.
+
+[Preprint](#preprint-dengue)
+:::
+
+::: {.tema}
+![](media/pesquisa/pinns.jpg){.tema-fig fig-alt="Curva de infectados em um surto de influenza e a aproximação obtida com uma PINN"}
+
+### Novos métodos
+
+Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas.
+
+[Tutorial](projetos.qmd#tutorial-de-pinns)
+:::
+
+::::
 
 ## Artigos
 
-::: {.pub}
+::: {#artigo-suscetibilidade .pub}
 [Estimating age-stratified measles susceptibility using the screening method: an example from 2018–21 measles resurgence in Brazil](https://doi.org/10.1093/trstmh/trag116)
 
 **Denise Cammarota**, Renato Mendes Coutinho, Roberto André Kraenkel
@@ -28,7 +79,7 @@ Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvol
 *Transactions of the Royal Society of Tropical Medicine and Hygiene*, 2026
 :::
 
-::: {.pub}
+::: {#artigo-risco .pub}
 [Estimating measles reintroduction risk in São Paulo using machine learning](https://doi.org/10.1016/j.puhe.2026.106417)
 
 **Denise Cammarota**, Danilo Pereira Mori, Flávia Cristina da Silva Sales, Isabela Galvão, Alícia Tavares da Silva Gomes, Frederico Prado, Ramon Wilk da Silva, Raquel Gardini Sanches Palasio, Pamella Cristina de Carvalho Lucas, Telma Regina Marques Pinto Carvalhanas, Ana Lúcia Frugis Yu
@@ -44,7 +95,7 @@ Angel M. Segura, **Denise Cammarota**, Noemi Zeraick Monteiro, Rafael Menezes, C
 *Frontiers in Ecology and Evolution*, 14, 1832820, 2026
 :::
 
-::: {.pub}
+::: {#artigo-meningite .pub}
 [Improving meningitis surveillance and diagnosis with machine learning: Insights from São Paulo](https://doi.org/10.1371/journal.pdig.0000925)
 
 Audêncio Victor, Diego Augusto Medeiros Santos, Eduardo Koerich Nery, Danilo Pereira Mori, Pamella Cristina de Carvalho Lucas, **Denise Cammarota**, Guillermo Leonardo Florez Montero, Fabiano Novaes Barcellos Filho, Ana Lúcia Frugis Yu, Telma Regina Marques Pinto Carvalhanas
@@ -62,7 +113,7 @@ Audêncio Victor, Diego Augusto Medeiros Santos, Eduardo Koerich Nery, Danilo Pe
 
 ## Preprints
 
-::: {.pub}
+::: {#preprint-dengue .pub}
 [Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1)
 
 **Denise Cammarota**, Renato Mendes Coutinho, Karina dos Santos, Roberto A. Kraenkel, Lincoln Suesdek

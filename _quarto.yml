@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - fonts/*
+    - files/*
 
 lang: pt-BR
 
@@ -16,10 +17,10 @@ website:
         href: about.qmd
       - text: Pesquisa
         href: pesquisa.qmd
+      - text: Projetos
+        href: projetos.qmd
       - text: Blog
         href: blog/index.qmd
-      #- text: Projetos
-      #  href: projects/index.qmd
       #- text: Notas
       #  href: notes.qmd
     right:

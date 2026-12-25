@@ -1,0 +1,47 @@
+---
+title: "Projetos"
+page-layout: article
+toc: false
+---
+
+Projetos de ciência de dados, software e ensino, com o código aberto no GitHub.
+
+::: {.projeto}
+## Risco de sarampo em São Paulo {#risco-de-sarampo}
+
+![](media/projetos/measles-ml-sp.jpg){fig-alt="Mapa do estado de São Paulo com o risco de sarampo estimado por município; o valor mais alto está na capital"}
+
+Quais municípios têm maior risco de reintrodução do sarampo? Treinamos cinco modelos de machine learning com dados públicos demográficos, socioeconômicos, de mobilidade e de vacinação, de 2007 a 2023, para estimar o risco nos 645 municípios do estado.
+
+O maior risco estimado está na região metropolitana da capital e em Santos. A chegada de passageiros em aeroportos internacionais está entre os fatores que mais pesam na previsão.
+
+[Python, R, scikit-learn, XGBoost, CatBoost, SHAP]{.ferramentas}
+
+[Código](https://github.com/denisecammarota/measles-ML-SP) · [Artigo em *Public Health*](https://doi.org/10.1016/j.puhe.2026.106417)
+:::
+
+::: {.projeto}
+## endemic.channels {#endemic-channels}
+
+![](media/projetos/endemic-channels.png){fig-alt="Canal endêmico por semana epidemiológica, com as faixas abaixo do esperado, esperado, alerta e epidemia"}
+
+Pacote em R para calcular e visualizar canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.
+
+A figura usa o conjunto de dados de exemplo do pacote.
+
+[R, ggplot2, dplyr]{.ferramentas}
+
+[Código e instalação](https://github.com/denisecammarota/endemic.channels)
+:::
+
+::: {.projeto}
+## Tutorial de PINNs {#tutorial-de-pinns}
+
+![](media/projetos/pinn.png){fig-alt="Proporção de infectados no surto de influenza de 1978 em um internato, comparada com a curva obtida pela PINN"}
+
+Cinco notebooks, em inglês, sobre redes neurais informadas pela física (PINNs) aplicadas a doenças infecciosas. O tutorial começa com o modelo SI, passa pelo SIR e termina com a inferência de parâmetros a partir de dados reais de um surto de influenza em um internato, em 1978.
+
+[Python, PyTorch]{.ferramentas}
+
+[Notebooks](https://github.com/denisecammarota/pinn-infectious-disease)
+:::

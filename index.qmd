@@ -12,6 +12,7 @@ toc: false
 <p class="hero-lead"><strong>Cientista de dados e pesquisadora em dados aplicados à saúde</strong>. Uso machine learning e modelagem matemática para entender a dinâmica de doenças infecciosas. Faço doutorado em Física no Instituto de Física Teórica (IFT&#8209;UNESP), em São Paulo, e defendo minha tese em janeiro de 2027.</p>
 <ul class="hero-links">
 <li><a href="mailto:denisescammarota@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a></li>
+<li><a href="files/CV_Denise_Cammarota.pdf"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>CV</a></li>
 <li><a href="https://scholar.google.com/citations?user=2E4me28AAAAJ&hl=es"><i class="bi bi-mortarboard" aria-hidden="true"></i>Google Scholar</a></li>
 <li><a href="https://github.com/denisecammarota"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
 <li><a href="https://www.linkedin.com/in/denise-cammarota/"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
@@ -47,6 +48,16 @@ Trabalho com análise e visualização de dados, machine learning e construção
 - [Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1) [Preprint, Research Square, 2026]{.pub-meta}
 
 [Toda a pesquisa](pesquisa.qmd)
+:::
+
+::: {.home-row}
+## Projetos
+
+- [Risco de sarampo em São Paulo](projetos.qmd#risco-de-sarampo) [Machine learning com dados públicos dos 645 municípios]{.pub-meta}
+- [endemic.channels](projetos.qmd#endemic-channels) [Pacote em R para canais endêmicos]{.pub-meta}
+- [Tutorial de PINNs](projetos.qmd#tutorial-de-pinns) [Redes neurais aplicadas a modelos de epidemias]{.pub-meta}
+
+[Todos os projetos](projetos.qmd)
 :::
 
 ::: {.home-row}
