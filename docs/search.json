@@ -1,31 +1,59 @@
 [
   {
-    "objectID": "index.html#o-que-faço",
-    "href": "index.html#o-que-faço",
-    "title": "Denise Cammarota",
-    "section": "O que faço",
-    "text": "O que faço\nTrabalho com análise e visualização de dados, machine learning e construção de relatórios e painéis de monitoramento, utilizando dados públicos e técnicas de ciência de dados. Na pesquisa, desenvolvo modelos matemáticos e métodos quantitativos e publico artigos científicos.\nFormação e competências"
-  },
-  {
-    "objectID": "index.html#publicações-em-destaque",
-    "href": "index.html#publicações-em-destaque",
-    "title": "Denise Cammarota",
-    "section": "Publicações em destaque",
-    "text": "Publicações em destaque\n\nEstimating age-stratified measles susceptibility using the screening method Transactions of the Royal Society of Tropical Medicine and Hygiene, 2026\nEstimating measles reintroduction risk in São Paulo using machine learning Public Health, 2026\nUntangling causal effects of climate and vector abundance on dengue Preprint, Research Square, 2026\n\nToda a pesquisa"
-  },
-  {
-    "objectID": "index.html#blog",
-    "href": "index.html#blog",
-    "title": "Denise Cammarota",
-    "section": "Blog",
-    "text": "Blog\nNeste site também mantenho um blog pessoal sobre modelagem, visualização e ciência de dados em geral.\nLer o blog"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
+    "objectID": "projetos.html",
+    "href": "projetos.html",
+    "title": "Projetos",
     "section": "",
-    "text": "Este é o meu blog pessoal, onde escrevo de forma geral sobre assuntos do meu interesse, passando por ciência e análise de dados, visualização e modelagem.\n\n\n\n\n\n\n\n\n  \n\n\n\n\nExemplo de post\n\n\n\n\n\n\n\nteste\n\n\n\n\n\n\n\n\n\n\n\n8 de mar. de 2026\n\n\n\n\n\n\nNenhum item correspondente"
+    "text": "Projetos de ciência de dados, software e ensino, com o código aberto no GitHub."
+  },
+  {
+    "objectID": "projetos.html#risco-de-sarampo",
+    "href": "projetos.html#risco-de-sarampo",
+    "title": "Projetos",
+    "section": "Risco de sarampo em São Paulo",
+    "text": "Risco de sarampo em São Paulo\n\nQuais municípios têm maior risco de reintrodução do sarampo? Treinamos cinco modelos de machine learning com dados públicos demográficos, socioeconômicos, de mobilidade e de vacinação, de 2007 a 2023, para estimar o risco nos 645 municípios do estado.\nO maior risco estimado está na região metropolitana da capital e em Santos. A chegada de passageiros em aeroportos internacionais está entre os fatores que mais pesam na previsão.\nPython, R, scikit-learn, XGBoost, CatBoost, SHAP\nCódigo · Artigo em Public Health"
+  },
+  {
+    "objectID": "projetos.html#endemic-channels",
+    "href": "projetos.html#endemic-channels",
+    "title": "Projetos",
+    "section": "endemic.channels",
+    "text": "endemic.channels\n\nPacote em R para calcular e visualizar canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.\nA figura usa o conjunto de dados de exemplo do pacote.\nR, ggplot2, dplyr\nCódigo e instalação"
+  },
+  {
+    "objectID": "projetos.html#tutorial-de-pinns",
+    "href": "projetos.html#tutorial-de-pinns",
+    "title": "Projetos",
+    "section": "Tutorial de PINNs",
+    "text": "Tutorial de PINNs\n\nCinco notebooks, em inglês, sobre redes neurais informadas pela física (PINNs) aplicadas a doenças infecciosas. O tutorial começa com o modelo SI, passa pelo SIR e termina com a inferência de parâmetros a partir de dados reais de um surto de influenza em um internato, em 1978.\nPython, PyTorch\nNotebooks"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre mim",
+    "section": "",
+    "text": "Sou doutoranda em Física no Instituto de Física Teórica da UNESP (IFT-UNESP), em São Paulo. Tenho competências em ciência e análise de dados, programação e modelagem matemática, que gosto de aplicar a problemas do meu interesse. Meu trabalho de pesquisa está atualmente situado na interface entre modelagem matemática, epidemiologia e ciência e análise de dados, com foco em compreender os mecanismos por trás da dinâmica de doenças infecciosas e em desenvolver e aplicar métodos quantitativos nas áreas de saúde pública e vigilância epidemiológica.\nBaixar CV (PDF)"
+  },
+  {
+    "objectID": "about.html#trajetória-acadêmica",
+    "href": "about.html#trajetória-acadêmica",
+    "title": "Sobre mim",
+    "section": "Trajetória acadêmica",
+    "text": "Trajetória acadêmica\nDoutorado (PhD) em Física\nInstituto de Física Teórica — UNESP\nAgosto de 2022 – presente\nTese: Modelagem matemática de doenças tropicais com heterogeneidades (defesa em janeiro de 2027)\nMestrado em Física\nInstituto Balseiro — Argentina\nFevereiro de 2021 – fevereiro de 2022\nTese: Modelos epidemiológicos de COVID-19: simulações computacionais, estatística bayesiana e técnicas de aprendizado de máquina\nGraduação em Física\nInstituto Balseiro — Argentina\nAgosto de 2018 – fevereiro de 2021\nDissertação: Modelos epidemiológicos de COVID-19: simulações computacionais, estatística bayesiana e técnicas de aprendizado de máquina"
+  },
+  {
+    "objectID": "about.html#competências",
+    "href": "about.html#competências",
+    "title": "Sobre mim",
+    "section": "Competências",
+    "text": "Competências\n\nMétodos\n\nanálise de dados (ETL, painéis, relatórios)\nciência de dados\nmachine learning e deep learning\nmachine learning científico\nmodelagem matemática de doenças infecciosas\nmodelos de equações diferenciais\nálgebra linear aplicada\n\n\n\nProgramação\n\nPython\nR\nSQL\nC/C++\n\n\n\nStack principal\n\nnumpy, pandas, matplotlib, seaborn\nscikit-learn, tensorflow\ntidyverse (dplyr, ggplot2, purrr)\nshiny, quarto"
+  },
+  {
+    "objectID": "blog/posts/post1.html",
+    "href": "blog/posts/post1.html",
+    "title": "Exemplo de post",
+    "section": "",
+    "text": "Este é um post de teste"
   },
   {
     "objectID": "pesquisa.html",
@@ -39,7 +67,7 @@
     "href": "pesquisa.html#temas",
     "title": "Pesquisa",
     "section": "Temas",
-    "text": "Temas\nDados públicos de vigilância. Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.\nRisco de sarampo. Estimativa do risco de sarampo a partir de dados públicos.\nSuscetibilidade ao sarampo. Uso de modelos para estimar a suscetibilidade da população ao sarampo.\nClima, vetores e dengue. Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nNovos métodos. Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas. Tenho um tutorial de PINNs no GitHub, em inglês."
+    "text": "Temas\n\n\n\n\nDados públicos de vigilância\nTécnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.\nArtigo sobre meningite · Pacote endemic.channels\n\n\n\n\n\nRisco de sarampo\nEstimativa do risco de sarampo nos municípios do estado de São Paulo a partir de dados públicos e machine learning.\nArtigo · Projeto\n\n\n\n\n\nSuscetibilidade ao sarampo\nUso de modelos para estimar a suscetibilidade da população ao sarampo.\nArtigo\n\n\n\n\n\n\n\nTemperaturaMosquitosCasos\n\n\nClima, vetores e dengue\nComo a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nPreprint\n\n\n\n\n\nNovos métodos\nAplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas.\nTutorial"
   },
   {
     "objectID": "pesquisa.html#artigos",
@@ -56,31 +84,38 @@
     "text": "Preprints\n\nUntangling causal effects of climate and vector abundance on dengue\nDenise Cammarota, Renato Mendes Coutinho, Karina dos Santos, Roberto A. Kraenkel, Lincoln Suesdek\nResearch Square, 2026\n\n\nMean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak\nGabriel V. Vian, Denise Cammarota, Roberto A. Kraenkel\narXiv:2612.25452, 2026\n\nA lista completa está no Google Scholar."
   },
   {
-    "objectID": "blog/posts/post1.html",
-    "href": "blog/posts/post1.html",
-    "title": "Exemplo de post",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
     "section": "",
-    "text": "Este é um post de teste"
+    "text": "Este é o meu blog pessoal, onde escrevo de forma geral sobre assuntos do meu interesse, passando por ciência e análise de dados, visualização e modelagem.\n\n\n\n\n\n\n\n\n  \n\n\n\n\nExemplo de post\n\n\n\n\n\n\n\nteste\n\n\n\n\n\n\n\n\n\n\n\n8 de mar. de 2026\n\n\n\n\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre mim",
-    "section": "",
-    "text": "Sou doutoranda em Física no Instituto de Física Teórica da UNESP (IFT-UNESP), em São Paulo. Tenho competências em ciência e análise de dados, programação e modelagem matemática, que gosto de aplicar a problemas do meu interesse. Meu trabalho de pesquisa está atualmente situado na interface entre modelagem matemática, epidemiologia e ciência e análise de dados, com foco em compreender os mecanismos por trás da dinâmica de doenças infecciosas e em desenvolver e aplicar métodos quantitativos nas áreas de saúde pública e vigilância epidemiológica."
+    "objectID": "index.html#o-que-faço",
+    "href": "index.html#o-que-faço",
+    "title": "Denise Cammarota",
+    "section": "O que faço",
+    "text": "O que faço\nTrabalho com análise e visualização de dados, machine learning e construção de relatórios e painéis de monitoramento, utilizando dados públicos e técnicas de ciência de dados. Na pesquisa, desenvolvo modelos matemáticos e métodos quantitativos e publico artigos científicos.\nFormação e competências"
   },
   {
-    "objectID": "about.html#trajetória-acadêmica",
-    "href": "about.html#trajetória-acadêmica",
-    "title": "Sobre mim",
-    "section": "Trajetória acadêmica",
-    "text": "Trajetória acadêmica\nDoutorado (PhD) em Física\nInstituto de Física Teórica — UNESP\nAgosto de 2022 – presente\nTese: Modelagem matemática de doenças tropicais com heterogeneidades (defesa em janeiro de 2027)\nMestrado em Física\nInstituto Balseiro — Argentina\nFevereiro de 2021 – fevereiro de 2022\nTese: Modelos epidemiológicos de COVID-19: simulações computacionais, estatística bayesiana e técnicas de aprendizado de máquina\nGraduação em Física\nInstituto Balseiro — Argentina\nAgosto de 2018 – fevereiro de 2021\nDissertação: Modelos epidemiológicos de COVID-19: simulações computacionais, estatística bayesiana e técnicas de aprendizado de máquina"
+    "objectID": "index.html#publicações-em-destaque",
+    "href": "index.html#publicações-em-destaque",
+    "title": "Denise Cammarota",
+    "section": "Publicações em destaque",
+    "text": "Publicações em destaque\n\nEstimating age-stratified measles susceptibility using the screening method Transactions of the Royal Society of Tropical Medicine and Hygiene, 2026\nEstimating measles reintroduction risk in São Paulo using machine learning Public Health, 2026\nUntangling causal effects of climate and vector abundance on dengue Preprint, Research Square, 2026\n\nToda a pesquisa"
   },
   {
-    "objectID": "about.html#competências",
-    "href": "about.html#competências",
-    "title": "Sobre mim",
-    "section": "Competências",
-    "text": "Competências\n\nMétodos\n\nanálise de dados (ETL, painéis, relatórios)\nciência de dados\nmachine learning e deep learning\nmachine learning científico\nmodelagem matemática de doenças infecciosas\nmodelos de equações diferenciais\nálgebra linear aplicada\n\n\n\nProgramação\n\nPython\nR\nSQL\nC/C++\n\n\n\nStack principal\n\nnumpy, pandas, matplotlib, seaborn\nscikit-learn, tensorflow\ntidyverse (dplyr, ggplot2, purrr)\nshiny, quarto"
+    "objectID": "index.html#projetos",
+    "href": "index.html#projetos",
+    "title": "Denise Cammarota",
+    "section": "Projetos",
+    "text": "Projetos\n\nRisco de sarampo em São Paulo Machine learning com dados públicos dos 645 municípios\nendemic.channels Pacote em R para canais endêmicos\nTutorial de PINNs Redes neurais aplicadas a modelos de epidemias\n\nTodos os projetos"
+  },
+  {
+    "objectID": "index.html#blog",
+    "href": "index.html#blog",
+    "title": "Denise Cammarota",
+    "section": "Blog",
+    "text": "Blog\nNeste site também mantenho um blog pessoal sobre modelagem, visualização e ciência de dados em geral.\nLer o blog"
   }
 ]
