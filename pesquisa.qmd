@@ -17,7 +17,7 @@ Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvol
 
 Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.
 
-[Artigo sobre meningite](#artigo-meningite) · [Pacote endemic.channels](projetos.qmd#endemic-channels)
+[Pacote endemic.channels](projetos.qmd#endemic-channels)
 :::
 
 ::: {.tema}
@@ -95,7 +95,7 @@ Angel M. Segura, **Denise Cammarota**, Noemi Zeraick Monteiro, Rafael Menezes, C
 *Frontiers in Ecology and Evolution*, 14, 1832820, 2026
 :::
 
-::: {#artigo-meningite .pub}
+::: {.pub}
 [Improving meningitis surveillance and diagnosis with machine learning: Insights from São Paulo](https://doi.org/10.1371/journal.pdig.0000925)
 
 Audêncio Victor, Diego Augusto Medeiros Santos, Eduardo Koerich Nery, Danilo Pereira Mori, Pamella Cristina de Carvalho Lucas, **Denise Cammarota**, Guillermo Leonardo Florez Montero, Fabiano Novaes Barcellos Filho, Ana Lúcia Frugis Yu, Telma Regina Marques Pinto Carvalhanas
