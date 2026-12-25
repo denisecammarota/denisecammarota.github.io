@@ -43,6 +43,7 @@ Minha atuação envolve análise e visualização de dados, construção de rela
 ## Publicações em destaque
 
 - [Estimating age-stratified measles susceptibility using the screening method](https://doi.org/10.1093/trstmh/trag116) [*Transactions of the Royal Society of Tropical Medicine and Hygiene*, 2026]{.pub-meta}
+- [Estimating measles reintroduction risk in São Paulo using machine learning](https://doi.org/10.1016/j.puhe.2026.106417) [*Public Health*, 2026]{.pub-meta}
 - [Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1) [Preprint, Research Square, 2026]{.pub-meta}
 
 [Toda a pesquisa](pesquisa.qmd)

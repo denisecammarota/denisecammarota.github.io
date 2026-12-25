@@ -11,7 +11,7 @@
     "href": "index.html#publicações-em-destaque",
     "title": "Denise Cammarota",
     "section": "Publicações em destaque",
-    "text": "Publicações em destaque\n\nEstimating age-stratified measles susceptibility using the screening method Transactions of the Royal Society of Tropical Medicine and Hygiene, 2026\nUntangling causal effects of climate and vector abundance on dengue Preprint, Research Square, 2026\n\nToda a pesquisa"
+    "text": "Publicações em destaque\n\nEstimating age-stratified measles susceptibility using the screening method Transactions of the Royal Society of Tropical Medicine and Hygiene, 2026\nEstimating measles reintroduction risk in São Paulo using machine learning Public Health, 2026\nUntangling causal effects of climate and vector abundance on dengue Preprint, Research Square, 2026\n\nToda a pesquisa"
   },
   {
     "objectID": "index.html#blog",
@@ -39,21 +39,21 @@
     "href": "pesquisa.html#temas",
     "title": "Pesquisa",
     "section": "Temas",
-    "text": "Temas\nClima, vetores e dengue. Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nSuscetibilidade ao sarampo. Como estimar a suscetibilidade por idade a partir de dados de vigilância de rotina.\nHeterogeneidade espacial. Como a aglomeração altera o limiar epidêmico em relação a modelos de população bem misturada.\nDinâmica de populações. Coexistência de espécies em modelos de competição com efeito Allee."
+    "text": "Temas\nDados públicos de vigilância. Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.\nRisco de sarampo. Estimativa do risco de sarampo a partir de dados públicos.\nSuscetibilidade ao sarampo. Uso de modelos para estimar a suscetibilidade da população ao sarampo.\nClima, vetores e dengue. Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.\nNovos métodos. Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas. Tenho um tutorial de PINNs no GitHub, em inglês."
   },
   {
     "objectID": "pesquisa.html#artigos",
     "href": "pesquisa.html#artigos",
     "title": "Pesquisa",
     "section": "Artigos",
-    "text": "Artigos\n\nEstimating age-stratified measles susceptibility using the screening method: an example from 2018–21 measles resurgence in Brazil\nDenise Cammarota, Renato Mendes Coutinho, Roberto André Kraenkel\nTransactions of the Royal Society of Tropical Medicine and Hygiene, 2026\n\n\nLotka–Volterra model with Allee effect: equilibria, coexistence and size scaling of maximum and minimum abundance\nDenise Cammarota, Noemi Zeraick Monteiro, Rafael Menezes, Hugo Fort, Angel M. Segura\nJournal of Mathematical Biology, 87, 82, 2023"
+    "text": "Artigos\n\nEstimating age-stratified measles susceptibility using the screening method: an example from 2018–21 measles resurgence in Brazil\nDenise Cammarota, Renato Mendes Coutinho, Roberto André Kraenkel\nTransactions of the Royal Society of Tropical Medicine and Hygiene, 2026\n\n\nEstimating measles reintroduction risk in São Paulo using machine learning\nDenise Cammarota, D. P. Mori, F. C. da Silva Sales, I. Galvão, A. T. da Silva Gomes, et al.\nPublic Health, 258, 106417, 2026\n\n\nUnveiling the size scaling of extinction and extremal abundance in marine phytoplankton\nAngel M. Segura, Denise Cammarota, Noemi Zeraick Monteiro, Rafael Menezes, Carla Kruk, Gonzalo Perera\nFrontiers in Ecology and Evolution, 14, 1832820, 2026\n\n\nImproving meningitis surveillance and diagnosis with machine learning: Insights from São Paulo\nAudêncio Victor, Diego Augusto Medeiros Santos, Eduardo Koerich Nery, Danilo Pereira Mori, Pamella Cristina de Carvalho Lucas, Denise Cammarota, Guillermo Leonardo Florez Montero, Fabiano Novaes Barcellos Filho, Ana Lúcia Frugis Yu, Telma Regina Marques Pinto Carvalhanas\nPLOS Digital Health, 4(7), e0000925, 2025\n\n\nLotka–Volterra model with Allee effect: equilibria, coexistence and size scaling of maximum and minimum abundance\nDenise Cammarota, Noemi Zeraick Monteiro, Rafael Menezes, Hugo Fort, Angel M. Segura\nJournal of Mathematical Biology, 87, 82, 2023"
   },
   {
     "objectID": "pesquisa.html#preprints",
     "href": "pesquisa.html#preprints",
     "title": "Pesquisa",
     "section": "Preprints",
-    "text": "Preprints\n\nMean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak\nGabriel V. Vian, Denise Cammarota, Roberto A. Kraenkel\narXiv:2612.25452, 2026\n\n\nUntangling causal effects of climate and vector abundance on dengue\nEm coautoria com Renato Mendes Coutinho, Roberto A. Kraenkel, Karina dos Santos e Lincoln Suesdek\nResearch Square, 2026\n\nA lista completa está no Google Scholar."
+    "text": "Preprints\n\nUntangling causal effects of climate and vector abundance on dengue\nDenise Cammarota, Renato Mendes Coutinho, Karina dos Santos, Roberto A. Kraenkel, Lincoln Suesdek\nResearch Square, 2026\n\n\nMean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak\nGabriel V. Vian, Denise Cammarota, Roberto A. Kraenkel\narXiv:2612.25452, 2026\n\nA lista completa está no Google Scholar."
   },
   {
     "objectID": "blog/posts/post1.html",
