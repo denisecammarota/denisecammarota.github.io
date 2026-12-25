@@ -1,0 +1,81 @@
+---
+title: "Pesquisa"
+page-layout: article
+toc: false
+---
+
+Pesquiso os mecanismos por trás da dinâmica de doenças infecciosas e desenvolvo métodos quantitativos para a saúde pública e a vigilância epidemiológica. Minha tese de doutorado, no IFT-UNESP, trata da modelagem matemática de doenças tropicais com heterogeneidades.
+
+## Temas
+
+**Dados públicos de vigilância.** Técnicas de ciência de dados aplicadas a dados públicos de vigilância epidemiológica, para transformá-los em informação útil e em sistemas de alerta.
+
+**Risco de sarampo.** Estimativa do risco de sarampo a partir de dados públicos.
+
+**Suscetibilidade ao sarampo.** Uso de modelos para estimar a suscetibilidade da população ao sarampo.
+
+**Clima, vetores e dengue.** Como a temperatura e a abundância de mosquitos influenciam os casos de dengue.
+
+**Novos métodos.** Aplicação de métodos recentes, como redes neurais informadas pela física (PINNs), à dinâmica de doenças infecciosas. Tenho um [tutorial de PINNs no GitHub](https://github.com/denisecammarota/pinn-infectious-disease), em inglês.
+
+## Artigos
+
+::: {.pub}
+[Estimating age-stratified measles susceptibility using the screening method: an example from 2018–21 measles resurgence in Brazil](https://doi.org/10.1093/trstmh/trag116)
+
+**Denise Cammarota**, Renato Mendes Coutinho, Roberto André Kraenkel
+
+*Transactions of the Royal Society of Tropical Medicine and Hygiene*, 2026
+:::
+
+::: {.pub}
+[Estimating measles reintroduction risk in São Paulo using machine learning](https://doi.org/10.1016/j.puhe.2026.106417)
+
+**Denise Cammarota**, Danilo Pereira Mori, Flávia Cristina da Silva Sales, Isabela Galvão, Alícia Tavares da Silva Gomes, Frederico Prado, Ramon Wilk da Silva, Raquel Gardini Sanches Palasio, Pamella Cristina de Carvalho Lucas, Telma Regina Marques Pinto Carvalhanas, Ana Lúcia Frugis Yu
+
+*Public Health*, 258, 106417, 2026
+:::
+
+::: {.pub}
+[Unveiling the size scaling of extinction and extremal abundance in marine phytoplankton](https://doi.org/10.3389/fevo.2026.1832820)
+
+Angel M. Segura, **Denise Cammarota**, Noemi Zeraick Monteiro, Rafael Menezes, Carla Kruk, Gonzalo Perera
+
+*Frontiers in Ecology and Evolution*, 14, 1832820, 2026
+:::
+
+::: {.pub}
+[Improving meningitis surveillance and diagnosis with machine learning: Insights from São Paulo](https://doi.org/10.1371/journal.pdig.0000925)
+
+Audêncio Victor, Diego Augusto Medeiros Santos, Eduardo Koerich Nery, Danilo Pereira Mori, Pamella Cristina de Carvalho Lucas, **Denise Cammarota**, Guillermo Leonardo Florez Montero, Fabiano Novaes Barcellos Filho, Ana Lúcia Frugis Yu, Telma Regina Marques Pinto Carvalhanas
+
+*PLOS Digital Health*, 4(7), e0000925, 2025
+:::
+
+::: {.pub}
+[Lotka–Volterra model with Allee effect: equilibria, coexistence and size scaling of maximum and minimum abundance](https://doi.org/10.1007/s00285-023-02012-5)
+
+**Denise Cammarota**, Noemi Zeraick Monteiro, Rafael Menezes, Hugo Fort, Angel M. Segura
+
+*Journal of Mathematical Biology*, 87, 82, 2023
+:::
+
+## Preprints
+
+::: {.pub}
+[Untangling causal effects of climate and vector abundance on dengue](https://doi.org/10.21203/rs.3.rs-11554713/v1)
+
+**Denise Cammarota**, Renato Mendes Coutinho, Karina dos Santos, Roberto A. Kraenkel, Lincoln Suesdek
+
+Research Square, 2026
+:::
+
+::: {.pub}
+[Mean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak](https://arxiv.org/abs/2612.25452)
+
+Gabriel V. Vian, **Denise Cammarota**, Roberto A. Kraenkel
+
+arXiv:2612.25452, 2026
+:::
+
+A lista completa está no [Google Scholar](https://scholar.google.com/citations?user=2E4me28AAAAJ&hl=es).
