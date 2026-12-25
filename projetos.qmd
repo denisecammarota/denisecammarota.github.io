@@ -21,11 +21,11 @@ O maior risco estimado está na região metropolitana da capital e em Santos. A 
 :::
 
 ::: {.projeto}
-## endemic.channels {#endemic-channels}
+## Canais endêmicos em R {#endemic-channels}
 
 ![](media/projetos/endemic-channels.png){fig-alt="Canal endêmico por semana epidemiológica, com as faixas abaixo do esperado, esperado, alerta e epidemia"}
 
-Pacote em R para calcular e visualizar canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.
+O pacote endemic.channels calcula e visualiza canais endêmicos a partir de séries de casos, com a metodologia de Bortman (1999) e tratamento da semana epidemiológica 53. O canal mostra se o número de casos de uma semana está dentro do esperado, em alerta ou em nível de epidemia.
 
 A figura usa o conjunto de dados de exemplo do pacote.
 
